@@ -1,20 +1,30 @@
 # Hi, I'm Rohith 👋
 
-**ECE Undergraduate | Embedded Systems | Firmware | Automotive Electronics**
+**ECE Undergraduate | Machine Learning | Computer Vision | Edge AI | Embedded Systems**
 
-I'm pursuing a B.E. in Electronics and Communication Engineering at **KPR Institute of Engineering and Technology (KPRIET)**, graduating in **2028**. I focus on firmware, microcontroller-based systems, communication protocols, and hardware/software integration.
+I'm pursuing a B.E. in Electronics and Communication Engineering at **KPR Institute of Engineering and Technology (KPRIET)**, graduating in **2028**. I build practical Python and data-driven applications alongside embedded and edge-AI systems.
 
-## Technical Focus
+## ML & AI Focus
 
-- **Programming:** C / Embedded C, C++, Python
-- **Embedded platforms:** STM32, ESP32 / ESP32-S3, Raspberry Pi, NVIDIA Jetson Nano
-- **Systems & communication:** Linux, QNX learning/porting, TCP/IP, CAN Bus, OBD-II, Bluetooth
-- **Engineering workflow:** Git, CMake, compiler warnings, unit testing, technical documentation
-- **Interests:** Firmware development, embedded software, automotive electronics, real-time systems
+- **Programming & data:** Python, Pandas, NumPy, C
+- **Machine learning:** Keras, YOLOv8, Edge Impulse; model training and dataset preparation through internship work
+- **Statistical learning & decision systems:** Wilson confidence intervals, Beta-Binomial Bayesian shrinkage, explainable decision rules
+- **Data intelligence:** search-term normalization, intent clustering, uncertainty estimation, human-review workflows
+- **Computer vision & edge inference:** OpenCV, ONNX Runtime, Raspberry Pi, Jetson Nano, STM32 X-CUBE-AI
+- **Application development:** Streamlit, Flask, FastAPI, React
+- **Engineering tools:** Git, Linux, automated testing
 
-> I distinguish implemented features from prototypes and planned work. I only report measurements and hardware validation when they have been verified.
+> I distinguish implemented functionality from prototypes, simulations, and planned work. I only report model metrics or hardware validation when supported by recorded tests.
 
-## Featured Embedded Projects
+## Featured ML & Data Projects
+
+### [TriageIQ — Search-Term Triage Engine](https://github.com/Rohith00755/search-term-triage-engine)
+Python data-processing and decision-support engine for search-term analysis. Includes statistical uncertainty estimates using Wilson score intervals, Beta-Binomial empirical Bayes shrinkage, intent normalization and clustering, explainable decision outputs, human-review flags, and automated tests. The repository README reports a 25,000-row benchmark and 66 test functions; these are repository-reported results and have not been independently reproduced here.
+
+### [CropShield AI — Agricultural Advisory Prototype](https://github.com/Rohith00755/cropshield-ai)
+React/Vite and Python API prototype for crop-related dashboards and advisory workflows. Some responses are demo/mock data. The prediction path is currently a prototype with rule-based output; it should not be treated as a validated trained-ML model. Model accuracy and field performance have not been established.
+
+## Edge AI & Embedded Projects
 
 ### [O-SAFE — Embedded Safety Supervisor](https://github.com/Rohith00755/osafe-embedded-safety-supervisor)
 C++17/POSIX TCP supervisor prototype with heartbeat monitoring, diagnostic state transitions, protocol parser tests, CMake, and a GitHub Actions build/test workflow. QNX target validation and physical vehicle integration remain future work.
@@ -25,10 +35,10 @@ ESP32-S3 wearable assistive-communication project using flex sensors and an IMU,
 ### [Smart Water Purifier Monitoring](https://github.com/Rohith00755/Smart-Water-Purifier-Monitoring)
 ESP32-S3 monitoring prototype integrating TDS and temperature sensing with an OLED interface. The repository documents simulated sensor values and limitations where applicable.
 
-## Additional Projects
+## Experience
 
-- [CropShield AI](https://github.com/Rohith00755/cropshield-ai) — agricultural management and crop-health advisory prototype.
-- [System Architect AI](https://github.com/Rohith00755/system-architect-ai) — software architecture exploration project.
+**Machine Learning Intern — Krish Tech**  
+Worked with YOLOv8 and Keras model training, dataset preparation/labeling using Edge Impulse, and Python GUI integration for prediction and confidence-score display.
 
 ## Achievements
 
@@ -51,4 +61,4 @@ Expected graduation: 2028
 
 ---
 
-*Portfolio focus: embedded software, firmware, hardware/software integration, testing, and clear engineering documentation.*
+*Portfolio focus: applied ML and data reasoning, computer vision, edge AI, embedded software, testing, and transparent engineering documentation.*
