@@ -22,11 +22,11 @@ I'm pursuing a B.E. in Electronics and Communication Engineering at **KPR Instit
 ## Machine Learning, Computer Vision & Edge AI Focus
 
 - **Programming & data:** Python, Pandas, NumPy, SciPy
-- **Machine learning:** scikit-learn (HistGradientBoosting, Random Forest, MLP, Logistic Regression, IsolationForest, TF-IDF), Keras, YOLOv8, Edge Impulse; model evaluation, calibration, and dataset preparation
+- **Machine learning:** TensorFlow 2 / Keras, scikit-learn (HistGradientBoosting, Random Forest, MLP, Logistic Regression, IsolationForest, TF-IDF), LightGBM, XGBoost, YOLOv8, Edge Impulse; model evaluation, calibration, and dataset preparation
 - **Statistical learning & decision systems:** Wilson confidence intervals, Beta-Binomial Bayesian shrinkage, active-learning human overrides, explainable decision rules
-- **Data intelligence:** search-term normalization, intent clustering, anomaly detection, uncertainty estimation, human-review workflows
+- **Data, SQL & LLM engineering:** DuckDB, BigQuery SQL, read-only guardrailed Text-to-SQL, RAG playbooks, Gemini API integration, search-term normalization, intent clustering, anomaly detection, human-review workflows
 - **Computer vision & edge inference:** OpenCV, ONNX Runtime, STM32 X-CUBE-AI
-- **Application development:** Streamlit, Altair, Flask, FastAPI, React
+- **Application & cloud tooling:** FastAPI, Streamlit, Altair, Flask, React, Docker, GCP Terraform blueprints (Cloud Run, BigQuery, GCS, Secret Manager)
 - **Engineering tools:** automated testing, Git, Linux
 
 > I distinguish implemented functionality from prototypes, simulations, and planned work. I only report model metrics or hardware validation when supported by recorded tests.
@@ -43,6 +43,9 @@ ESP32 wearable assistive-communication project using flex sensors and an MPU6050
 ESP32-S3 monitoring prototype integrating TDS and temperature sensing with an OLED interface. The repository documents simulated sensor values and limitations where applicable.
 
 ## Featured ML & Data Projects
+
+### [RevGuard AI — Revenue & Churn Intelligence Copilot](https://github.com/Rohith00755/revenue-churn-copilot)
+End-to-end revenue risk and retention platform combining a **TensorFlow 2.21** Multi-Task Wide & Deep neural network, a **DuckDB / BigQuery SQL** ELT feature warehouse, **Gemini API** Text-to-SQL & RAG playbooks (with deterministic local fallback), and a **FastAPI** dashboard with an interactive What-If risk simulator. Built on a synthetic multi-table B2B SaaS dataset (`1,200` accounts across `12` months: `14,400` usage rows, `14,400` billing events, `11,753` support tickets) with strict chronological, zero-account-overlap splits (`7,560` train / `360` val / `180` unseen test rows). Benchmarked against `DummyClassifier`, `Logistic + Ridge`, `LightGBM`, and `XGBoost` with bootstrap 95% CIs (`0.7887` test ROC-AUC, `0.6673` PR-AUC, `0.6306` F1, `0.155` Brier score, `21.018%` NRR MAE; `455.8 KB` `SavedModel` export) and verified by `14` automated `pytest` tests; GCP `Dockerfile`, `cloudbuild.yaml`, BigQuery DDL/BQML scripts, and Terraform IaC (`infra/gcp/`) are included as deployment blueprints (not run against live GCP locally).
 
 ### [Bank Term-Deposit Propensity ML](https://github.com/Rohith00755/bank-marketing-propensity-ml)
 Reproducible tabular ML pipeline and interactive FastAPI demo on the public UCI Bank Marketing dataset (`45,211` raw records, `45,195` deduplicated modeling rows, pre-call `duration` leakage excluded). Compares `DummyClassifier`, `LogisticRegression`, `RandomForest`, and `HistGradientBoosting` with 5-fold stratified CV and 1,000-resample bootstrap 95% CIs (`0.8037` test ROC-AUC, `0.4398` PR-AUC, `0.4836` F1, `0.0825` Brier score, `4.27x` top-decile lift), exporting diagnostic plots, held-out sample predictions, and 11 automated tests.
