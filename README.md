@@ -76,4 +76,4 @@ Expected graduation: 2028
 
 ---
 
-*Portfolio focus: embedded systems, firmware development, microcontroller interfacing, applied machine learning, computer vision, edge AI, testing, and transparent engineering documentation.*
+*Portfolio focus: embedded systems, firmware development, microcontroller interfacing, machine learning, data-driven applications, computer vision, edge AI, model evaluation, testing, and transparent engineering documentation.*
