@@ -21,12 +21,12 @@ I'm pursuing a B.E. in Electronics and Communication Engineering at **KPR Instit
 
 ## Machine Learning, Computer Vision & Edge AI Focus
 
-- **Programming & data:** Python, Pandas, NumPy
-- **Machine learning:** scikit-learn (HistGradientBoosting, Random Forest, Logistic Regression), Keras, YOLOv8, Edge Impulse; model evaluation, calibration, and dataset preparation
-- **Statistical learning & decision systems:** Wilson confidence intervals, Beta-Binomial Bayesian shrinkage, explainable decision rules
-- **Data intelligence:** search-term normalization, intent clustering, uncertainty estimation, human-review workflows
+- **Programming & data:** Python, Pandas, NumPy, SciPy
+- **Machine learning:** scikit-learn (HistGradientBoosting, Random Forest, MLP, Logistic Regression, IsolationForest, TF-IDF), Keras, YOLOv8, Edge Impulse; model evaluation, calibration, and dataset preparation
+- **Statistical learning & decision systems:** Wilson confidence intervals, Beta-Binomial Bayesian shrinkage, active-learning human overrides, explainable decision rules
+- **Data intelligence:** search-term normalization, intent clustering, anomaly detection, uncertainty estimation, human-review workflows
 - **Computer vision & edge inference:** OpenCV, ONNX Runtime, STM32 X-CUBE-AI
-- **Application development:** Streamlit, Flask, FastAPI, React
+- **Application development:** Streamlit, Altair, Flask, FastAPI, React
 - **Engineering tools:** automated testing, Git, Linux
 
 > I distinguish implemented functionality from prototypes, simulations, and planned work. I only report model metrics or hardware validation when supported by recorded tests.
@@ -48,7 +48,7 @@ ESP32-S3 monitoring prototype integrating TDS and temperature sensing with an OL
 Reproducible tabular ML pipeline and interactive FastAPI demo on the public UCI Bank Marketing dataset (`45,211` raw records, `45,195` deduplicated modeling rows, pre-call `duration` leakage excluded). Compares `DummyClassifier`, `LogisticRegression`, `RandomForest`, and `HistGradientBoosting` with 5-fold stratified CV and 1,000-resample bootstrap 95% CIs (`0.8037` test ROC-AUC, `0.4398` PR-AUC, `0.4836` F1, `0.0825` Brier score, `4.27x` top-decile lift), exporting diagnostic plots, held-out sample predictions, and 11 automated tests.
 
 ### [TriageIQ — Search-Term Triage Engine](https://github.com/Rohith00755/search-term-triage-engine)
-Python data-processing and decision-support engine for search-term analysis. Includes statistical uncertainty estimates using Wilson score intervals, Beta-Binomial empirical Bayes shrinkage, intent normalization and clustering, explainable decision outputs, human-review flags, a 25,000-row dataset benchmark, and 66 automated unit tests.
+End-to-end 4-stage machine learning and statistical decision-support engine for paid-search query triage, structured across modular `frontend/` (Streamlit + Altair), `backend/`, `triage_engine/`, and `models/` stacks. Combines Word+Char TF-IDF + Logistic Regression semantic intent classification (`92.36%` 5-fold CV accuracy), a latent binomial CVR predictor (`0.7001` validation ROC-AUC), `IsolationForest` anomaly detection, Wilson score bounds, and Beta-Binomial empirical Bayes shrinkage with a 4-family supervised triage classifier (`HistGradientBoosting` champion: `98.80%` test accuracy, `0.9858` Macro F1, `0.9991` OvR ROC-AUC on `3,750` held-out queries; benchmarked against `RandomForest`, `MLPNeuralNet`, and `LogisticRegression`). Includes an interactive `ML Model Studio`, online active learning with 8x-weighted human review overrides, intent clustering (`16,775` clusters across `8,521` apps), an AI Search Copilot (`40+` intents), Google Ads exports, a `25,000`-query benchmark (`1,179` Promote / `5,267` Block / `18,554` Ignore; `$372,126.02` waste blocked), GitHub Actions CI, and `76` automated unit tests.
 
 ### [CropShield AI — Agricultural Advisory Prototype](https://github.com/Rohith00755/cropshield-ai)
 React/Vite and Python API prototype for crop-related dashboards and advisory workflows. Some responses are demo/mock data. The prediction path is currently a prototype with rule-based output; it should not be treated as a validated trained-ML model. Model accuracy and field performance have not been established.
