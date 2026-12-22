@@ -7,6 +7,8 @@
 <p align="center"><a href="https://github.com/Rohith00755/esp32s3-fingerprint-attendance"><img src="assets/p0.svg" width="49%" alt="Fingerprint attendance · Matches prints locally and logs shifts online. · 7 rule tests passed"></a> <a href="https://github.com/Rohith00755/osafe-embedded-safety-supervisor"><img src="assets/p1.svg" width="49%" alt="O-SAFE · Detects missing heartbeats after 5 seconds. · 13 parser assertions passed"></a><br>
 <a href="https://github.com/Rohith00755/GestureX-Smart-Glove"><img src="assets/p2.svg" width="49%" alt="GestureX · Turns finger bends into relay commands. · 4 flex sensors + MPU6050"></a> <a href="https://github.com/Rohith00755/Smart-Water-Purifier-Monitoring"><img src="assets/p3.svg" width="49%" alt="Water monitor · Compares inlet and outlet TDS on an OLED. · 2 probes + DS18B20"></a></p>
 
+<a href="https://github.com/Rohith00755/cropshield-ai"><img src="assets/crop.svg" width="100%" alt="CropShield AI · Soil nutrient monitoring via ESP-NOW and ESP32-S3 · React and FastAPI dashboard demo"></a>
+
 <img src="assets/tools.svg" width="100%" alt="Tech stack — Languages · Embedded C, C++, Python, SQL | Hardware · ESP32-S3, STM32F446RE, Raspberry Pi 5, Jetson Nano | Interfaces · UART, SPI, I²C, CAN, GPIO, PWM, ADC | Systems · QNX 8, Embedded Linux, TCP/IP, Wi-Fi, Bluetooth | Development · STM32CubeIDE, Arduino IDE, CMake, Git | AI / ML · OpenCV, TensorFlow, Keras, YOLOv8, scikit-learn">
 
 <img src="assets/experience.svg" width="100%" alt="MEMSTECH Innovation · Jetson Nano biometric attendance | Krish Tech · YOLOv8 and Keras">
