@@ -1,94 +1,62 @@
-![Rohith S • Embedded systems and firmware • ECE at KPRIET, 2028](assets/rohith-circuit.svg)
+<img src="assets/header.svg" width="100%" alt="Rohith S | Embedded Systems and Firmware | KPRIET 2028 | Open to firmware internships">
 
-<p align="center">
-<a href="https://www.linkedin.com/in/rohith-sathish-971052327"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-15394A?style=for-the-badge&logo=linkedin"></a>
-<a href="mailto:s.rohith.gt@gmail.com"><img alt="Email me" src="https://img.shields.io/badge/Email_me-087F73?style=for-the-badge&logo=gmail&logoColor=white"></a>
-<a href="#projects"><img alt="Explore projects" src="https://img.shields.io/badge/Explore_projects-FFBA72?style=for-the-badge&logo=github&logoColor=101827"></a>
-</p>
+<p align="center"><a href="mailto:s.rohith.gt@gmail.com"><img src="assets/mail.svg" width="27%" alt="Email"></a> &nbsp; <a href="https://www.linkedin.com/in/rohith-sathish-971052327"><img src="assets/linkedin.svg" width="27%" alt="LinkedIn"></a> &nbsp; <a href="https://github.com/Rohith00755?tab=repositories"><img src="assets/github.svg" width="27%" alt="Repositories"></a></p>
 
-I’m **Rohith**, an ECE student at KPRIET graduating in 2028. I write **embedded C and C++** for sensor interfaces, connected devices and automotive prototypes. I enjoy tracing a signal from a physical input to the firmware decision it triggers.
+<img src="assets/builds.svg" width="100%" alt="Embedded projects">
 
-**Looking for embedded systems and automotive firmware internships.**
+<p align="center"><a href="https://github.com/Rohith00755/esp32s3-fingerprint-attendance"><img src="assets/p0.svg" width="49%" alt="Fingerprint attendance · Matches prints locally and logs shifts online. · 7 rule tests passed"></a> <a href="https://github.com/Rohith00755/osafe-embedded-safety-supervisor"><img src="assets/p1.svg" width="49%" alt="O-SAFE · Detects missing heartbeats after 5 seconds. · 13 parser assertions passed"></a><br>
+<a href="https://github.com/Rohith00755/GestureX-Smart-Glove"><img src="assets/p2.svg" width="49%" alt="GestureX · Turns finger bends into relay commands. · 4 flex sensors + MPU6050"></a> <a href="https://github.com/Rohith00755/Smart-Water-Purifier-Monitoring"><img src="assets/p3.svg" width="49%" alt="Water monitor · Compares inlet and outlet TDS on an OLED. · 2 probes + DS18B20"></a></p>
 
-## Projects
+<img src="assets/tools.svg" width="100%" alt="Tech stack — Languages · Embedded C, C++, Python, SQL | Hardware · ESP32-S3, STM32F446RE, Raspberry Pi 5, Jetson Nano | Interfaces · UART, SPI, I²C, CAN, GPIO, PWM, ADC | Systems · QNX 8, Embedded Linux, TCP/IP, Wi-Fi, Bluetooth | Development · STM32CubeIDE, Arduino IDE, CMake, Git | AI / ML · OpenCV, TensorFlow, Keras, YOLOv8, scikit-learn">
 
-<table>
-<tr><td width="50%" valign="top">
+<img src="assets/experience.svg" width="100%" alt="MEMSTECH Innovation · Jetson Nano biometric attendance | Krish Tech · YOLOv8 and Keras">
 
-### [GestureX ↗](https://github.com/Rohith00755/GestureX-Smart-Glove)
+<img src="assets/awards.svg" width="100%" alt="1st AVANZARE V19.0 · STEM Innovators Expo winner · 2nd IEEE WIE · 3rd IEEE Project Expo · SRM TRP finalist">
 
-**A wearable interface for assistive communication**
-
-Four flex sensors capture finger positions. An ESP32 sends gestures over Bluetooth and switches two relays.
-
-`ESP32` `MPU6050` `Bluetooth`
-
-</td><td width="50%" valign="top">
-
-### [O-SAFE ↗](https://github.com/Rohith00755/osafe-embedded-safety-supervisor)
-
-**What happens when a heartbeat stops?**
-
-A C++ supervisor distinguishes a silent node from an explicit fault. CI checks the message parser. QNX testing is pending.
-
-`C++17` `POSIX` `TCP`
-
-</td></tr>
-<tr><td valign="top">
-
-### [Water purifier monitor ↗](https://github.com/Rohith00755/Smart-Water-Purifier-Monitoring)
-
-**Compare water readings before and after filtration**
-
-An ESP32-S3 samples two TDS probes and a DS18B20 temperature sensor. The OLED displays readings and estimated TDS reduction. pH and dissolved oxygen are simulated.
-
-`ADC` `1-Wire` `I²C`
-
-</td><td valign="top">
-
-### VoltSage · In progress
-
-**Trace an engine RPM request to the CAN bus**
-
-An Android app sends an OBD-II request over Bluetooth to an ESP32. Serial logs confirm the controller attempted transmission. A vehicle response still needs verification.
-
-`ESP32 TWAI` `CAN` `OBD-II`
-
-</td></tr>
-</table>
-
-## On my workbench
-
-![C, C++, Raspberry Pi, Linux, CMake, Git and Python](https://skillicons.dev/icons?i=c,cpp,raspberrypi,linux,cmake,git,python)
-
-**Microcontrollers** · STM32 Nucleo-F446RE · ESP32 · ESP32-S3  
-**Peripherals and protocols** · GPIO · PWM · ADC · UART · SPI · I²C · CAN  
-**Development** · STM32CubeIDE · Arduino IDE · CMake · Embedded Linux
-
-I’ve booted **QNX 8** on a Raspberry Pi 5 and set up the AArch64 toolchain. My next step is to run the O-SAFE supervisor on the board.
-
-## Highlights
-
-🏆 **1st place** at AVANZARE V19.0, a 24-hour hardware hackathon at Kongu Engineering College  
-🥇 **Winner** at STEM Innovators Expo · 🥈 **2nd place** at IEEE WIE Innovation Showcase
-
-**3rd place** at IEEE Project Expo, KPRIET · **Finalist** at SRM TRP Hackathon, IoT track
-
-## AI & machine learning
-
-During my **ML internship at Krish Tech**, I labelled data in Edge Impulse, trained YOLOv8 and Keras models, and built a Python interface to display predictions and confidence scores.
-
-- [Bank marketing](https://github.com/Rohith00755/bank-marketing-propensity-ml) · Pre-call subscription prediction with **0.8037 test ROC-AUC**
-- [RevGuard AI](https://github.com/Rohith00755/revenue-churn-copilot) · Churn simulation on synthetic accounts
-- [TriageIQ](https://github.com/Rohith00755/search-term-triage-engine) · Search intent classification and anomaly detection
+<img src="assets/credentials.svg" width="100%" alt="QNX — Realtime Programming for the QNX Operating System · NPTEL — Blockchain and its Applications · NPTEL — Introduction to Industry 4.0 and Industrial IoT · NPTEL — Microsensors and Nanosensors · Samsung Innovation Campus — Artificial Intelligence">
 
 <details>
-<summary>GitHub activity</summary>
+<summary><strong>Education & leadership</strong></summary>
 
-![Rohith's GitHub contribution streak](https://streak-stats.demolab.com/?user=Rohith00755&theme=transparent&hide_border=true)
+**B.E. Electronics and Communication Engineering** · KPR Institute of Engineering and Technology, 2028<br>
+Minor in Embedded Firmware Development (NASSCOM)<br>
+**Academic Coordinator, ECE** · 2025–26 · Coordinated faculty and student activities.<br>
+**Ignitron** · 2025–26 · Designed, tested and documented IoT prototypes with the product team.<br>
+IEEE Student Member
 
 </details>
 
----
+<details>
+<summary><strong>More embedded projects</strong></summary>
 
-**KPR Institute of Engineering and Technology** · Graduating in 2028 · [s.rohith.gt@gmail.com](mailto:s.rohith.gt@gmail.com)
+**BioSoH** · STM32F446RE and X-CUBE-AI for on-device PPG baseline monitoring.<br>
+**Smart Farming Assistant** · Raspberry Pi 5 and Arducam 64 MP for crop imaging.<br>
+**On my bench** · QNX 8 on Raspberry Pi 5 and CAN diagnostics with ESP32 TWAI.
+
+</details>
+
+<details>
+<summary><strong>AI & machine learning</strong></summary>
+
+<a href="https://github.com/Rohith00755/bank-marketing-propensity-ml">Bank marketing</a> · 0.8037 test ROC-AUC<br>
+<a href="https://github.com/Rohith00755/revenue-churn-copilot">RevGuard AI</a> · Churn simulation on synthetic data<br>
+<a href="https://github.com/Rohith00755/search-term-triage-engine">TriageIQ</a> · Search intent classification
+
+</details>
+
+<details>
+<summary><strong>Workshops & participation</strong></summary>
+
+NIT Trichy workshop · Entrepreneurship pitch at SSN Chennai<br>
+Hackathon participation · Techashy 2.0 · Hacksagon 2026 · InnovestHack 2025
+
+</details>
+
+<details>
+<summary><strong>Project testing & limitations</strong></summary>
+
+Seven local attendance rule cases and 13 O-SAFE parser assertions passed. Testing the reconstructed logger on hardware and the supervisor timeout on target is pending. The water monitor simulates pH and dissolved oxygen.
+
+</details>
+
+<p align="center"><a href="mailto:s.rohith.gt@gmail.com">s.rohith.gt@gmail.com</a> &nbsp; / &nbsp; Coimbatore, India</p>
