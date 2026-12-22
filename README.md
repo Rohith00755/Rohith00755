@@ -1,85 +1,61 @@
-# Hi, I'm Rohith 👋
+<h1 align="center">Hi, I'm Rohith S 👋</h1>
+<p align="center"><strong>Embedded Systems & Firmware · Machine Learning & Computer Vision</strong><br>
+B.E. Electronics and Communication Engineering · KPRIET · Class of 2028</p>
 
-**ECE Undergraduate | Embedded Systems & Firmware | Machine Learning | Computer Vision | Edge AI**
+<p align="center">
+  <a href="https://www.linkedin.com/in/rohith-sathish-971052327"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"></a>
+  <a href="mailto:s.rohith.gt@gmail.com"><img alt="Email Rohith" src="https://img.shields.io/badge/Email_Rohith-087F73?style=for-the-badge"></a>
+</p>
 
-I'm pursuing a B.E. in Electronics and Communication Engineering at **KPR Institute of Engineering and Technology (KPRIET)**, graduating in **2028**. My interests span **core embedded engineering and firmware development** as well as **machine learning and edge AI**. I enjoy building systems that connect software, hardware, data, and real-world applications.
+I build firmware that reads sensors and controls devices, and I train models that help people make decisions. My favorite part of both is testing what happens when the inputs get messy, from a missing heartbeat on a TCP connection to a feature that only becomes available after a prediction is due.
 
-## About Me
+**Open to internships in embedded systems, automotive firmware, and edge AI.**
 
-- Interested in **Embedded C/C++, microcontroller firmware, hardware interfacing, communication protocols, and embedded Linux**.
-- Also work on **machine learning, computer vision, data analysis, and edge-AI prototypes**.
-- Focus on practical implementation, testing, clear documentation, and being transparent about what is implemented versus simulated or planned.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=2200&color=169C91&width=480&lines=ESP32+%E2%86%92+Bluetooth+%E2%86%92+GestureX;Python+%E2%86%92+TensorFlow+%E2%86%92+RevGuard+AI" alt="GestureX and RevGuard AI technology highlights">
 
-## Embedded Systems & Firmware Focus
+## Selected projects
 
-- **Programming:** C, Embedded C, C++, Python
-- **Microcontrollers & platforms:** STM32 (Nucleo-F446RE), ESP32 / ESP32-S3
-- **Embedded Linux & edge platforms:** Linux, Raspberry Pi 5, NVIDIA Jetson Nano; QNX development/learning
-- **Interfaces & communication:** UART, I2C, SPI, GPIO, TCP/IP, CAN-related project work
-- **Tools:** STM32CubeIDE, Arduino IDE, Git, CMake, Linux command line
-- **Engineering practices:** peripheral interfacing, debugging, protocol testing, build automation, technical documentation
+| Embedded systems | What I built and tested |
+|---|---|
+| [O-SAFE](https://github.com/Rohith00755/osafe-embedded-safety-supervisor) | Built a C++17 supervisor that monitors TCP heartbeats and changes diagnostic states. Added protocol parser tests and automated builds with GitHub Actions. QNX and vehicle testing are pending. |
+| [GestureX](https://github.com/Rohith00755/GestureX-Smart-Glove) | Combined flex sensors and an MPU6050 on an ESP32 glove to send gestures over Bluetooth and control appliances through relays. |
+| [Water purifier monitor](https://github.com/Rohith00755/Smart-Water-Purifier-Monitoring) | Used an ESP32-S3 and OLED to compare inlet and outlet TDS and display water temperature. The prototype simulates pH and dissolved oxygen. |
 
-## Machine Learning, Computer Vision & Edge AI Focus
+| Machine learning | What I built and evaluated |
+|---|---|
+| [Bank deposit prediction](https://github.com/Rohith00755/bank-marketing-propensity-ml) | Compared classifiers on the UCI Bank Marketing dataset. Excluded call duration because it is unknown before a call. Achieved **0.8037 test ROC-AUC**. |
+| [RevGuard AI](https://github.com/Rohith00755/revenue-churn-copilot) | Trained a TensorFlow churn model on synthetic SaaS data and built a FastAPI dashboard where users can change account activity and see how predicted risk shifts. |
+| [TriageIQ](https://github.com/Rohith00755/search-term-triage-engine) | Combined intent classification, conversion estimates, and anomaly detection to flag paid-search queries for human review in Streamlit. |
 
-- **Programming & data:** Python, Pandas, NumPy, SciPy
-- **Machine learning:** TensorFlow 2 / Keras, scikit-learn (HistGradientBoosting, Random Forest, MLP, Logistic Regression, IsolationForest, TF-IDF), LightGBM, XGBoost, YOLOv8, Edge Impulse; model evaluation, calibration, and dataset preparation
-- **Statistical learning & decision systems:** Wilson confidence intervals, Beta-Binomial Bayesian shrinkage, active-learning human overrides, explainable decision rules
-- **Data, SQL & LLM engineering:** DuckDB, BigQuery SQL, read-only guardrailed Text-to-SQL, RAG playbooks, Gemini API integration, search-term normalization, intent clustering, anomaly detection, human-review workflows
-- **Computer vision & edge inference:** OpenCV, ONNX Runtime, STM32 X-CUBE-AI
-- **Application & cloud tooling:** FastAPI, Streamlit, Altair, Flask, React, Docker, GCP Terraform blueprints (Cloud Run, BigQuery, GCS, Secret Manager)
-- **Engineering tools:** automated testing, Git, Linux
+Also building [CropShield AI](https://github.com/Rohith00755/cropshield-ai), a crop advisory prototype that currently uses demo data and rule-based recommendations.
 
-> I distinguish implemented functionality from prototypes, simulations, and planned work. I only report model metrics or hardware validation when supported by recorded tests.
+## Tools I use
 
-## Featured Embedded & Firmware Projects
+<p><img src="https://skillicons.dev/icons?i=c,cpp,python,raspberrypi,linux,cmake,opencv,tensorflow,sklearn,git,docker" alt="C, C++, Python, Raspberry Pi, Linux, CMake, OpenCV, TensorFlow, scikit-learn, Git and Docker"></p>
 
-### [O-SAFE — Embedded Safety Supervisor](https://github.com/Rohith00755/osafe-embedded-safety-supervisor)
-C++17/POSIX TCP supervisor prototype with heartbeat monitoring, diagnostic state transitions, protocol parser tests, CMake, and a GitHub Actions build/test workflow. QNX target validation and physical vehicle integration remain future work.
+- **Firmware** · Embedded C, C++, STM32 Nucleo-F446RE, ESP32-S3, UART, SPI, I²C, CAN
+- **Edge computing** · Raspberry Pi 5, Jetson Nano, OpenCV, ONNX Runtime, Edge Impulse
+- **ML and data** · Python, pandas, scikit-learn, TensorFlow, YOLOv8, XGBoost, SQL
+- **Currently learning** · QNX on Raspberry Pi 5 and automotive diagnostics over CAN
 
-### [GestureX — Smart Assistive Glove](https://github.com/Rohith00755/GestureX-Smart-Glove)
-ESP32 wearable assistive-communication project using flex sensors and an MPU6050 IMU, streaming gesture states over Bluetooth Classic (`BluetoothSerial`) with relay-based appliance control.
+## Experience and awards
 
-### [Smart Water Purifier Monitoring](https://github.com/Rohith00755/Smart-Water-Purifier-Monitoring)
-ESP32-S3 monitoring prototype integrating TDS and temperature sensing with an OLED interface. The repository documents simulated sensor values and limitations where applicable.
+**Machine Learning Intern · Krish Tech**  
+Prepared and labelled datasets in Edge Impulse, trained YOLOv8 and Keras models, and integrated predictions and confidence scores into a Python GUI.
 
-## Featured ML & Data Projects
+- **1st place** · AVANZARE V19.0, 24-hour hardware hackathon at Kongu Engineering College
+- **Winner** · STEM Innovators Expo, KPRIET
+- **2nd place** · IEEE WIE Innovation Showcase, Idea Pitch
+- **3rd place** · IEEE Project Expo, KPRIET
+- **Finalist** · SRM TRP Hackathon, IoT track
 
-### [RevGuard AI — Revenue & Churn Intelligence Copilot](https://github.com/Rohith00755/revenue-churn-copilot)
-A revenue and customer-retention platform that helps identify accounts at risk of churn. It combines a TensorFlow model with a DuckDB/BigQuery data pipeline and a Gemini-powered assistant for asking questions about business data. A FastAPI dashboard includes a What-If simulator to explore how changes in account activity may affect risk. The project uses a synthetic SaaS dataset; its test results are documented in the repository.
+<details>
+<summary>GitHub activity</summary>
 
-### [Bank Term-Deposit Propensity ML](https://github.com/Rohith00755/bank-marketing-propensity-ml)
-A machine learning project that estimates whether a customer is likely to subscribe to a bank term deposit. It prepares and analyses the UCI Bank Marketing dataset, compares several classification models, and avoids using call duration because it is only known after the call. The project includes model evaluation, prediction examples, and a FastAPI demo. The recorded test ROC-AUC is **0.8037**.
+![Rohith's GitHub contribution streak](https://streak-stats.demolab.com/?user=Rohith00755&theme=transparent&hide_border=true)
 
-### [TriageIQ — Search-Term Triage Engine](https://github.com/Rohith00755/search-term-triage-engine)
-A tool that helps review paid-search terms and decide which queries to promote, block, or investigate. It combines text-based intent detection, conversion prediction, and anomaly detection with statistical checks to make recommendations more careful. The Streamlit dashboard includes model comparisons, search-term insights, and a human-review option for uncertain decisions.
-
-### [CropShield AI — Agricultural Advisory Prototype](https://github.com/Rohith00755/cropshield-ai)
-A web prototype for crop-related dashboards and advisory workflows. It currently uses demo data and rule-based predictions, so it is an early prototype rather than a validated trained-ML system. Model accuracy and field performance have not yet been established.
-
-## Experience
-
-**Machine Learning Intern — Krish Tech**  
-Worked with YOLOv8 and Keras model training, dataset preparation/labeling using Edge Impulse, and Python GUI integration for prediction and confidence-score display.
-
-## Achievements
-
-- 1st Place — **AVANZARE V19.0 Hardware Hackathon**, IEEE Student Branch
-- 3rd Place — IEEE Project Expo, KPR
-- Winner — STEM Innovators Expo
-- Finalist — SRM TRP Hackathon (IoT)
-
-## Education
-
-**B.E. Electronics and Communication Engineering**  
-KPR Institute of Engineering and Technology (KPRIET)  
-Expected graduation: 2028
-
-## Connect
-
-- **GitHub:** [@Rohith00755](https://github.com/Rohith00755)
-- **LinkedIn:** [Rohith S](https://www.linkedin.com/in/rohith-sathish-971052327)
-- **Email:** s.rohith.gt@gmail.com
+</details>
 
 ---
 
-*Portfolio focus: embedded systems, firmware development, microcontroller interfacing, machine learning, data-driven applications, computer vision, edge AI, model evaluation, testing, and transparent engineering documentation.*
+**KPR Institute of Engineering and Technology** · Graduating in 2028 · [s.rohith.gt@gmail.com](mailto:s.rohith.gt@gmail.com)
