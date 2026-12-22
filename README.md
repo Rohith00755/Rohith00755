@@ -1,53 +1,84 @@
-<h1 align="center">Hi, I'm Rohith S 👋</h1>
-<p align="center"><strong>Embedded Systems & Firmware · Machine Learning & Computer Vision</strong><br>
-B.E. Electronics and Communication Engineering · KPRIET · Class of 2028</p>
+![Rohith S • Embedded systems and machine learning • ECE at KPRIET, 2028](assets/rohith-circuit.svg)
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/rohith-sathish-971052327"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"></a>
-  <a href="mailto:s.rohith.gt@gmail.com"><img alt="Email Rohith" src="https://img.shields.io/badge/Email_Rohith-087F73?style=for-the-badge"></a>
+<a href="https://www.linkedin.com/in/rohith-sathish-971052327"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-15394A?style=for-the-badge&logo=linkedin"></a>
+<a href="mailto:s.rohith.gt@gmail.com"><img alt="Email me" src="https://img.shields.io/badge/Email_me-087F73?style=for-the-badge&logo=gmail&logoColor=white"></a>
+<a href="#projects"><img alt="Explore projects" src="https://img.shields.io/badge/Explore_projects-FFBA72?style=for-the-badge&logo=github&logoColor=101827"></a>
 </p>
 
-I build firmware that reads sensors and controls devices, and I train models that help people make decisions. My favorite part of both is testing what happens when the inputs get messy, from a missing heartbeat on a TCP connection to a feature that only becomes available after a prediction is due.
+I’m **Rohith**, an ECE student at KPR Institute of Engineering and Technology. I build things that respond to signals, from a glove that turns finger movements into commands to a supervisor that notices when a device goes silent.
 
-**Open to internships in embedded systems, automotive firmware, and edge AI.**
+**Currently exploring** QNX on Raspberry Pi 5 and automotive diagnostics over CAN. Open to embedded, firmware and edge AI internships.
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=2200&color=169C91&width=480&lines=ESP32+%E2%86%92+Bluetooth+%E2%86%92+GestureX;Python+%E2%86%92+TensorFlow+%E2%86%92+RevGuard+AI" alt="GestureX and RevGuard AI technology highlights">
+## Projects
 
-## Selected projects
+<table>
+<tr><td width="50%" valign="top">
 
-| Embedded systems | What I built and tested |
-|---|---|
-| [O-SAFE](https://github.com/Rohith00755/osafe-embedded-safety-supervisor) | Built a C++17 supervisor that monitors TCP heartbeats and changes diagnostic states. Added protocol parser tests and automated builds with GitHub Actions. QNX and vehicle testing are pending. |
-| [GestureX](https://github.com/Rohith00755/GestureX-Smart-Glove) | Combined flex sensors and an MPU6050 on an ESP32 glove to send gestures over Bluetooth and control appliances through relays. |
-| [Water purifier monitor](https://github.com/Rohith00755/Smart-Water-Purifier-Monitoring) | Used an ESP32-S3 and OLED to compare inlet and outlet TDS and display water temperature. The prototype simulates pH and dissolved oxygen. |
+### [GestureX ↗](https://github.com/Rohith00755/GestureX-Smart-Glove)
 
-| Machine learning | What I built and evaluated |
-|---|---|
-| [Bank deposit prediction](https://github.com/Rohith00755/bank-marketing-propensity-ml) | Compared classifiers on the UCI Bank Marketing dataset. Excluded call duration because it is unknown before a call. Achieved **0.8037 test ROC-AUC**. |
-| [RevGuard AI](https://github.com/Rohith00755/revenue-churn-copilot) | Trained a TensorFlow churn model on synthetic SaaS data and built a FastAPI dashboard where users can change account activity and see how predicted risk shifts. |
-| [TriageIQ](https://github.com/Rohith00755/search-term-triage-engine) | Combined intent classification, conversion estimates, and anomaly detection to flag paid-search queries for human review in Streamlit. |
+**A wearable interface for assistive communication**
 
-Also building [CropShield AI](https://github.com/Rohith00755/cropshield-ai), a crop advisory prototype that currently uses demo data and rule-based recommendations.
+Four flex sensors capture finger positions. An ESP32 sends gestures over Bluetooth and switches two relays.
 
-## Tools I use
+`ESP32` `MPU6050` `Bluetooth`
 
-<p><img src="https://skillicons.dev/icons?i=c,cpp,python,raspberrypi,linux,cmake,opencv,tensorflow,sklearn,git,docker" alt="C, C++, Python, Raspberry Pi, Linux, CMake, OpenCV, TensorFlow, scikit-learn, Git and Docker"></p>
+</td><td width="50%" valign="top">
 
-- **Firmware** · Embedded C, C++, STM32 Nucleo-F446RE, ESP32-S3, UART, SPI, I²C, CAN
-- **Edge computing** · Raspberry Pi 5, Jetson Nano, OpenCV, ONNX Runtime, Edge Impulse
-- **ML and data** · Python, pandas, scikit-learn, TensorFlow, YOLOv8, XGBoost, SQL
-- **Currently learning** · QNX on Raspberry Pi 5 and automotive diagnostics over CAN
+### [O-SAFE ↗](https://github.com/Rohith00755/osafe-embedded-safety-supervisor)
 
-## Experience and awards
+**What happens when a heartbeat stops?**
 
-**Machine Learning Intern · Krish Tech**  
-Prepared and labelled datasets in Edge Impulse, trained YOLOv8 and Keras models, and integrated predictions and confidence scores into a Python GUI.
+A C++ supervisor distinguishes a silent node from an explicit fault. CI checks the message parser. QNX testing is pending.
 
-- **1st place** · AVANZARE V19.0, 24-hour hardware hackathon at Kongu Engineering College
-- **Winner** · STEM Innovators Expo, KPRIET
-- **2nd place** · IEEE WIE Innovation Showcase, Idea Pitch
-- **3rd place** · IEEE Project Expo, KPRIET
-- **Finalist** · SRM TRP Hackathon, IoT track
+`C++17` `POSIX` `TCP`
+
+</td></tr>
+<tr><td valign="top">
+
+### [RevGuard AI ↗](https://github.com/Rohith00755/revenue-churn-copilot)
+
+**Explore churn risk one input at a time**
+
+A simulator shows how changing account activity affects predicted churn on synthetic SaaS data.
+
+`TensorFlow` `DuckDB` `FastAPI`
+
+</td><td valign="top">
+
+### [Bank marketing ML ↗](https://github.com/Rohith00755/bank-marketing-propensity-ml)
+
+**Predict subscriptions before the call**
+
+Excluded call duration to avoid leaking future information. The top 10% of ranked clients subscribed at **4.27×** the test average.
+
+`scikit-learn` `ROC-AUC 0.8037`
+
+</td></tr>
+</table>
+
+**More builds** · [Water purifier monitor](https://github.com/Rohith00755/Smart-Water-Purifier-Monitoring) · [TriageIQ](https://github.com/Rohith00755/search-term-triage-engine) · [CropShield AI](https://github.com/Rohith00755/cropshield-ai)
+
+## On my workbench
+
+![C, C++, Python, Raspberry Pi, Linux, CMake, OpenCV, TensorFlow, scikit-learn, Git and Docker](https://skillicons.dev/icons?i=c,cpp,python,raspberrypi,linux,cmake,opencv,tensorflow,sklearn,git,docker)
+
+**Hardware** · STM32 Nucleo-F446RE · ESP32-S3 · Raspberry Pi 5 · Jetson Nano  
+**Interfaces** · UART · SPI · I²C · CAN
+
+## Highlights
+
+🏆 **1st place** at AVANZARE V19.0, a 24-hour hardware hackathon at Kongu Engineering College  
+🥇 **Winner** at STEM Innovators Expo · 🥈 **2nd place** at IEEE WIE Innovation Showcase
+
+<details>
+<summary>Internship and more competitions</summary>
+
+**Machine Learning Intern at Krish Tech** · Labelled datasets in Edge Impulse, trained YOLOv8 and Keras models, and displayed predictions and confidence scores in a Python GUI.
+
+**3rd place** at IEEE Project Expo, KPRIET · **Finalist** at SRM TRP Hackathon, IoT track
+
+</details>
 
 <details>
 <summary>GitHub activity</summary>
