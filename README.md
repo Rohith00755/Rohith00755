@@ -9,7 +9,7 @@
 
 <a href="https://github.com/Rohith00755/cropshield-ai"><img src="assets/crop.svg" width="100%" alt="CropShield AI · Soil nutrient monitoring via ESP-NOW and ESP32-S3 · React and FastAPI dashboard demo"></a>
 
-<a href="https://github.com/Rohith00755/esp32s3-worker-safety-wearable"><img src="assets/worker-safety.svg" width="100%" alt="PSEUDONERDS · SIH 2025 Hardware · ESP32-S3 smart rescue glove · reconstructed firmware and control-centre demo"></a>
+<a href="https://github.com/Rohith00755/PSEUDONERDS-Smart-Rescue-Worker-Safety-Glove"><img src="assets/worker-safety.svg" width="100%" alt="PSEUDONERDS · SIH 2025 Hardware · ESP32-S3 smart rescue glove · reconstructed firmware and control-centre demo"></a>
 
 <img src="assets/tools.svg" width="100%" alt="Tech stack — Languages · Embedded C, C++, Python, SQL | Hardware · ESP32-S3, STM32F446RE, Raspberry Pi 5, Jetson Nano | Interfaces · UART, SPI, I²C, CAN, GPIO, PWM, ADC | Systems · QNX 8, Embedded Linux, TCP/IP, Wi-Fi, Bluetooth | Development · STM32CubeIDE, Arduino IDE, CMake, Git | AI / ML · OpenCV, TensorFlow, Keras, YOLOv8, scikit-learn">
 
