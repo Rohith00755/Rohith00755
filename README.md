@@ -9,6 +9,8 @@
 
 <a href="https://github.com/Rohith00755/cropshield-ai"><img src="assets/crop.svg" width="100%" alt="CropShield AI · Soil nutrient monitoring via ESP-NOW and ESP32-S3 · React and FastAPI dashboard demo"></a>
 
+<a href="https://github.com/Rohith00755/Rohith00755/blob/main/projects/worker-safety.md"><img src="assets/worker-safety.svg" width="100%" alt="Rescue worker safety wearable · ESP32-S3 design for vital signs, air quality and fatigue indicators"></a>
+
 <img src="assets/tools.svg" width="100%" alt="Tech stack — Languages · Embedded C, C++, Python, SQL | Hardware · ESP32-S3, STM32F446RE, Raspberry Pi 5, Jetson Nano | Interfaces · UART, SPI, I²C, CAN, GPIO, PWM, ADC | Systems · QNX 8, Embedded Linux, TCP/IP, Wi-Fi, Bluetooth | Development · STM32CubeIDE, Arduino IDE, CMake, Git | AI / ML · OpenCV, TensorFlow, Keras, YOLOv8, scikit-learn">
 
 <img src="assets/experience.svg" width="100%" alt="MEMSTECH Innovation · Jetson Nano biometric attendance | Krish Tech · YOLOv8 and Keras">
